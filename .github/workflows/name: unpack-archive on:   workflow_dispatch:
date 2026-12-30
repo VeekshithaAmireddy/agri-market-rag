@@ -1,3 +1,0 @@
-name: unpack-archive
-on:
-  workflow_dispatch:
