@@ -1,0 +1,15 @@
+# Retrieval
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+fastembed>=0.4          # ONNX embeddings, no torch needed
+faiss-cpu>=1.8
+
+# Generation (OpenAI or any OpenAI-compatible server, including Ollama)
+langchain-openai>=0.2
+
+# Loading PDFs and YAML
+pypdf>=4.0
+PyYAML>=6.0
+
+# Tests
+pytest>=7.4

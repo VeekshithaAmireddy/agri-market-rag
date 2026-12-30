@@ -1,0 +1,22 @@
+{"question": "What does modal price mean?", "expected_doc_ids": ["how-mandi-prices-are-recorded", "glossary"]}
+{"question": "How many kilograms are in a quintal?", "expected_doc_ids": ["units-and-conversions"]}
+{"question": "What is an APMC market?", "expected_doc_ids": ["how-mandi-prices-are-recorded", "glossary"]}
+{"question": "What licence covers the price data?", "expected_doc_ids": ["data-source-and-licence"]}
+{"question": "Where does the mandi price data come from?", "expected_doc_ids": ["data-source-and-licence"]}
+{"question": "What does a wide price spread mean?", "expected_doc_ids": ["how-mandi-prices-are-recorded", "reading-the-monthly-report"]}
+{"question": "Which commodities count as pulses in the category list?", "expected_doc_ids": ["commodity-categories"]}
+{"question": "Why does the report only rank commodities traded in at least three markets?", "expected_doc_ids": ["reading-the-monthly-report"]}
+{"question": "Does the corpus include minimum support price information?", "expected_doc_ids": ["reading-the-monthly-report", "data-source-and-licence"]}
+{"question": "How is the average modal price in the headline numbers calculated?", "expected_doc_ids": ["reading-the-monthly-report"]}
+{"question": "How many markets reported in Gujarat in March 2019?", "expected_doc_ids": ["state_gujarat_2019-03"]}
+{"question": "What was the average modal price in Punjab in April 2019?", "expected_doc_ids": ["state_punjab_2019-04"]}
+{"question": "How many records does the All India report for March 2019 contain?", "expected_doc_ids": ["national_2019-03"]}
+{"question": "Across India, which commodity had the highest average modal price in April 2019?", "expected_doc_ids": ["national_2019-04"]}
+{"question": "Across India, what was the average price spread for Lime in April 2019?", "expected_doc_ids": ["national_2019-04"]}
+{"question": "Across India, which commodity had the largest month-on-month price fall in May 2019?", "expected_doc_ids": ["national_2019-05"]}
+{"question": "In Tamil Nadu in April 2019, which commodity had the widest price spread?", "expected_doc_ids": ["state_tamil-nadu_2019-04"]}
+{"question": "What was the average price spread in Kerala in May 2019?", "expected_doc_ids": ["state_kerala_2019-05"]}
+{"question": "What was the price of wheat in Suryapet mandi?", "answerable": false}
+{"question": "Who is the agriculture minister of India?", "answerable": false}
+{"question": "What will paddy prices be in 2027?", "answerable": false}
+{"question": "What is the retail price of tomatoes in Hyderabad today?", "answerable": false}
